@@ -128,7 +128,7 @@
     "charcheck": "^0.4.1",
     "jszip": "^3.10.2",
     "ooxml-validate": "^0.0.5",
-    "oxfmt": "^0.81.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "7.0.2008",
     "shiki": "^4.6.0",
