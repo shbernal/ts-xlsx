@@ -131,7 +131,7 @@
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "oxlint-tsgolint": "7.0.2008",
-    "shiki": "^4.6.0",
+    "shiki": "^4.6.1",
     "typescript": "^7.0.2",
     "vitepress": "^1.6.4",
     "vue": "^3.5.47"
