@@ -127,7 +127,7 @@
     "@types/node": "^24.19.5",
     "charcheck": "^0.4.1",
     "jszip": "^3.10.2",
-    "ooxml-validate": "^0.0.5",
+    "ooxml-validate": "^0.0.6",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "oxlint-tsgolint": "7.0.2008",
