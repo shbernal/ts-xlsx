@@ -214,7 +214,7 @@ importers:
         specifier: 7.0.2008
         version: 7.0.2008
       shiki:
-        specifier: ^4.8.0
+        specifier: ^4.8.2
         version: 4.8.2
       typescript:
         specifier: ^7.0.2
